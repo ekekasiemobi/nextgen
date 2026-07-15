@@ -4,7 +4,9 @@ function Services() {
 
   return (
     
-    <div>Services</div>
+    <div className="hero-image h-screen">
+      Services
+    </div>
   )
 }
 

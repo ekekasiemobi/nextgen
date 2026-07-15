@@ -4,7 +4,10 @@ function Contact() {
 
   return (
     
-    <div>Contact</div>
+    <div className="hero-image h-screen">
+      Contact
+
+    </div>
   )
 }
 

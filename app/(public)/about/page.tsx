@@ -4,7 +4,9 @@ function About() {
 
   return (
     
-    <div>About</div>
+    <div className="hero-image h-screen">
+      About
+    </div>
   )
 }
 

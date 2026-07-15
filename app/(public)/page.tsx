@@ -7,7 +7,7 @@ export default function Home() {
     <>
       
       <div className="hero-image h-screen relative">
-          <Image className="w-full mt-[-11]" src="/Group 1.png" width={1000} height={40} alt="" />
+          <Image className="w-full mt-[-13]" src="/Group 1.png" width={1000} height={40} alt="" />
 
           <div  className="flex justify-between items-center w-[80vw] mx-auto gap-9">
 
@@ -26,6 +26,27 @@ export default function Home() {
 
           </div>         
       </div>
+      
+      <div className="bg-white ">
+        <div className="w h-[400]">
+          
+        </div>
+      </div>
+
+      <div className="bg-[#9C29B2] ">
+        <div className="h-[600] relative">
+          <Image className="w-full absolute mt-[-50]" src="/Group 33.png" alt="" width={1000} height={50}/>
+        </div>
+  
+      </div>
+
+      <div className="bg-[white] ">
+        <div className="h-[400] relative">
+          <Image className="w-full absolute mt-[-50]" src="/Group 33.png" alt="" width={1000} height={50}/>
+        </div>
+      </div>
+      
+      
        
     </>
   );

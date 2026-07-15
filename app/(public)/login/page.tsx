@@ -4,7 +4,9 @@ function Login() {
 
   return (
     
-    <div>Login</div>
+    <div className="hero-image h-screen">
+      Login
+    </div>
   )
 }
 
