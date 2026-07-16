@@ -1,5 +1,6 @@
 import Image from "next/image";
 import "../globals.css"
+import Card from "./components/card";
 
 
 export default function Home() {
@@ -29,7 +30,9 @@ export default function Home() {
       
       <div className="bg-white ">
         <div className="w h-[400]">
-          
+            {/* <h1>Providing Good Qualities For Your Loving Kids</h1>
+            <Card icon="/image1.jpg" title="hero" description="hell" /> */}
+            
         </div>
       </div>
 
